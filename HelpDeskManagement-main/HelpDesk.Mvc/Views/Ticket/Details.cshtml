@@ -1,0 +1,20 @@
+@model HelpDesk.Mvc.Models.Ticket
+
+@{
+    ViewData["Title"] = "Ticket Details";
+}
+
+<h2>Ticket Details</h2>
+
+<div class="card">
+    <div class="card-body">
+        <h4 class="card-title">@Model.Title</h4>
+        <p><strong>Status:</strong> @Model.Status</p>
+        <p><strong>Priority:</strong> @Model.Priority</p>
+        <p><strong>Raised By:</strong> @(Model.RaisedBy ?? "N/A")</p>
+        <p><strong>Created Date:</strong> @Model.CreatedDate</p>
+        <p><strong>Description:</strong> @Model.Description</p>
+    </div>
+</div>
+
+<a asp-action="Index" class="btn btn-primary mt-3">Back to Dashboard</a>

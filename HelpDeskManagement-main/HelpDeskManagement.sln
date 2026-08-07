@@ -1,0 +1,34 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "HelpDesk.Api", "HelpDesk.Api\HelpDesk.Api.csproj", "{D5E4C12C-304F-4377-A086-253896A32D11}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "HelpDesk.Mvc", "HelpDesk.Mvc\HelpDesk.Mvc.csproj", "{A767ECF9-3039-4FA8-ABE5-0F9606ED339C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "HelpDesk.Tests", "HelpDesk.Tests\HelpDesk.Tests.csproj", "{BE07197A-22DF-4763-A33A-0A1F67A8D71D}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D5E4C12C-304F-4377-A086-253896A32D11}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D5E4C12C-304F-4377-A086-253896A32D11}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D5E4C12C-304F-4377-A086-253896A32D11}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D5E4C12C-304F-4377-A086-253896A32D11}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A767ECF9-3039-4FA8-ABE5-0F9606ED339C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A767ECF9-3039-4FA8-ABE5-0F9606ED339C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A767ECF9-3039-4FA8-ABE5-0F9606ED339C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A767ECF9-3039-4FA8-ABE5-0F9606ED339C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{BE07197A-22DF-4763-A33A-0A1F67A8D71D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BE07197A-22DF-4763-A33A-0A1F67A8D71D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BE07197A-22DF-4763-A33A-0A1F67A8D71D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BE07197A-22DF-4763-A33A-0A1F67A8D71D}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
